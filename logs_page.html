@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Portfolio Logs</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: "#051424",
+              surface: "#161B22",
+              "surface-container": "#1E293B",
+              "surface-container-low": "#172033",
+              "surface-container-lowest": "#0B1220",
+              "on-surface": "#F8FAFC",
+              "on-surface-variant": "#B8C7C9",
+              outline: "#849495",
+              "outline-variant": "#334155",
+              "primary-fixed": "#00DBE7",
+              "primary-fixed-dim": "#00DBE7",
+              "secondary-fixed-dim": "#A5B4FC",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+              mono: ["JetBrains Mono", "monospace"],
+              "label-mono": ["JetBrains Mono", "monospace"],
+            },
+            fontSize: {
+              "display-md": ["3rem", { lineHeight: "1", fontWeight: "700" }],
+              "headline-sm": ["1.25rem", { lineHeight: "1.3", fontWeight: "600" }],
+              "body-md": ["0.95rem", { lineHeight: "1.65", fontWeight: "400" }],
+              "label-mono": ["0.75rem", { lineHeight: "1.4", fontWeight: "700" }],
+              "data-point": ["0.6875rem", { lineHeight: "1.4", fontWeight: "700" }],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body
+    class="bg-background text-on-surface min-h-screen grid-bg selection:bg-primary-fixed-dim selection:text-background overflow-y-auto"
+  >
+    <main
+      class="min-h-screen px-4 py-6 md:px-8 flex items-center justify-center relative"
+    >
+      <div
+        class="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(0,219,231,0.12),transparent_32%),linear-gradient(180deg,rgba(5,20,36,0.6),rgba(5,20,36,0.95))]"
+      ></div>
+      <section
+        class="glass-panel glow-border w-full max-w-4xl max-h-[92vh] overflow-hidden rounded-lg relative z-10 shadow-2xl"
+        aria-labelledby="logs-title"
+        role="dialog"
+        aria-modal="true"
+      >
+        <header
+          class="flex items-start justify-between gap-4 border-b border-outline-variant/40 bg-surface-container-low/70 px-5 py-4 md:px-7"
+        >
+          <div>
+            <p
+              class="font-label-mono text-label-mono text-primary-fixed-dim uppercase tracking-widest mb-2"
+            >
+              // Portfolio Update Wizard
+            </p>
+            <h1
+              class="font-display text-display-md max-md:text-3xl"
+              id="logs-title"
+            >
+              CHANGE LOGS
+            </h1>
+          </div>
+          <a
+            class="inline-flex h-10 w-10 items-center justify-center rounded border border-outline-variant/50 text-outline hover:text-primary-fixed-dim hover:border-primary-fixed-dim transition-colors"
+            href="index.html"
+            aria-label="Close logs and return home"
+          >
+            <span class="material-symbols-outlined">close</span>
+          </a>
+        </header>
+
+        <div class="grid md:grid-cols-[220px_1fr] min-h-[520px] max-h-[calc(92vh-96px)]">
+          <aside
+            class="border-b md:border-b-0 md:border-r border-outline-variant/30 bg-surface-container-lowest/40 p-4 md:p-5"
+          >
+            <div
+              class="font-label-mono text-data-point text-outline uppercase tracking-widest mb-4"
+              id="step-count"
+            ></div>
+            <div class="logs-scrollbar flex md:flex-col gap-2 overflow-x-auto md:overflow-y-auto md:overflow-x-hidden md:max-h-[430px]" id="log-steps"></div>
+          </aside>
+
+          <div class="flex flex-col min-h-0">
+            <article class="logs-scrollbar p-5 md:p-8 overflow-y-auto min-h-0 flex-1">
+              <div class="flex flex-wrap items-center gap-3 mb-5">
+                <span
+                  class="font-label-mono text-data-point text-primary-fixed-dim border border-primary-fixed-dim/40 bg-primary-fixed-dim/10 px-3 py-1 uppercase tracking-widest"
+                  id="log-version"
+                ></span>
+                <span
+                  class="font-label-mono text-data-point text-outline uppercase tracking-widest"
+                  id="log-date"
+                ></span>
+              </div>
+              <h2
+                class="font-display text-2xl md:text-3xl text-on-surface mb-3"
+                id="log-title"
+              ></h2>
+              <p
+                class="font-body text-body-md text-on-surface-variant mb-7 max-w-2xl"
+                id="log-remark"
+              ></p>
+
+              <div class="grid md:grid-cols-2 gap-5">
+                <section
+                  class="bg-surface-container-low/70 border border-outline-variant/40 rounded-lg p-5"
+                >
+                  <h3
+                    class="font-label-mono text-label-mono text-outline uppercase tracking-widest mb-4 flex items-center gap-2"
+                  >
+                    <span class="material-symbols-outlined text-base">edit_note</span>
+                    Changes
+                  </h3>
+                  <ul class="space-y-3 font-body text-body-md text-on-surface/90" id="log-changes"></ul>
+                </section>
+
+                <section
+                  class="bg-surface-container-low/70 border border-outline-variant/40 rounded-lg p-5"
+                >
+                  <h3
+                    class="font-label-mono text-label-mono text-outline uppercase tracking-widest mb-4 flex items-center gap-2"
+                  >
+                    <span class="material-symbols-outlined text-base">flag</span>
+                    Notes
+                  </h3>
+                  <ul class="space-y-3 font-body text-body-md text-on-surface/90" id="log-notes"></ul>
+                </section>
+              </div>
+            </article>
+
+            <footer
+              class="border-t border-outline-variant/30 bg-surface-container-low/70 p-4 md:px-8 flex flex-col sm:flex-row justify-between gap-3"
+            >
+              <button
+                class="inline-flex items-center justify-center gap-2 border border-outline-variant/60 px-4 py-2 font-label-mono text-label-mono uppercase tracking-widest text-outline hover:text-primary-fixed-dim hover:border-primary-fixed-dim transition-colors disabled:opacity-30 disabled:pointer-events-none"
+                id="prev-log"
+                type="button"
+              >
+                <span class="material-symbols-outlined text-base">chevron_left</span>
+                Previous
+              </button>
+              <button
+                class="inline-flex items-center justify-center gap-2 border border-primary-fixed-dim/70 bg-primary-fixed-dim/10 px-4 py-2 font-label-mono text-label-mono uppercase tracking-widest text-primary-fixed-dim hover:bg-primary-fixed-dim/20 transition-colors disabled:opacity-30 disabled:pointer-events-none"
+                id="next-log"
+                type="button"
+              >
+                Next
+                <span class="material-symbols-outlined text-base">chevron_right</span>
+              </button>
+            </footer>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const logs = [
+        {
+          version: "LOG 001",
+          date: "May 24, 2026",
+          title: "BALBON_CORE v1.0 Launch",
+          remark:
+            "Official launch of the BALBON_CORE portfolio framework, featuring a sleek new design and enhanced user experience.",
+          changes: [
+            "Complete overhaul of the portfolio's visual design, adopting a modern and cohesive aesthetic.",
+            "Implementation of a new 'Logs' section to transparently communicate updates and changes to visitors.",
+            "Improved navigation structure for easier access to different sections of the portfolio.",
+            "Enhanced responsiveness and performance across all devices."
+          ],
+          notes: [
+            "This update marks a significant milestone in the evolution of the portfolio, setting the stage for future enhancements and content additions."
+          ]
+        }
+      ];
+
+      const stepCount = document.getElementById("step-count");
+      const stepContainer = document.getElementById("log-steps");
+      const version = document.getElementById("log-version");
+      const date = document.getElementById("log-date");
+      const title = document.getElementById("log-title");
+      const remark = document.getElementById("log-remark");
+      const changes = document.getElementById("log-changes");
+      const notes = document.getElementById("log-notes");
+      const prev = document.getElementById("prev-log");
+      const next = document.getElementById("next-log");
+      let current = 0;
+
+      function renderList(target, items) {
+        target.innerHTML = "";
+        items.forEach((item) => {
+          const li = document.createElement("li");
+          li.className = "flex gap-3";
+          li.innerHTML = `<span class="material-symbols-outlined text-primary-fixed-dim text-lg mt-0.5">check_circle</span><span>${item}</span>`;
+          target.appendChild(li);
+        });
+      }
+
+      function renderSteps() {
+        stepContainer.innerHTML = "";
+        logs.forEach((log, index) => {
+          const button = document.createElement("button");
+          button.type = "button";
+          button.className =
+            "shrink-0 md:w-full text-left border px-3 py-2 font-label-mono text-data-point uppercase tracking-widest transition-colors";
+          button.textContent = log.version;
+          button.addEventListener("click", () => {
+            current = index;
+            renderLog();
+          });
+          stepContainer.appendChild(button);
+        });
+      }
+
+      function renderLog() {
+        const log = logs[current];
+        stepCount.textContent = `Entry ${current + 1} / ${logs.length}`;
+        version.textContent = log.version;
+        date.textContent = log.date;
+        title.textContent = log.title;
+        remark.textContent = log.remark;
+        renderList(changes, log.changes);
+        renderList(notes, log.notes);
+
+        [...stepContainer.children].forEach((button, index) => {
+          const active = index === current;
+          button.classList.toggle("border-primary-fixed-dim", active);
+          button.classList.toggle("text-primary-fixed-dim", active);
+          button.classList.toggle("bg-primary-fixed-dim/10", active);
+          button.classList.toggle("border-outline-variant/50", !active);
+          button.classList.toggle("text-outline", !active);
+        });
+
+        prev.disabled = current === 0;
+        next.disabled = current === logs.length - 1;
+      }
+
+      prev.addEventListener("click", () => {
+        current = Math.max(0, current - 1);
+        renderLog();
+      });
+
+      next.addEventListener("click", () => {
+        current = Math.min(logs.length - 1, current + 1);
+        renderLog();
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft") prev.click();
+        if (event.key === "ArrowRight") next.click();
+        if (event.key === "Escape") window.location.href = "index.html";
+      });
+
+      renderSteps();
+      renderLog();
+    </script>
+  </body>
+</html>

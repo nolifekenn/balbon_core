@@ -1,0 +1,416 @@
+<!doctype html>
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Education</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface": "#d4e4fa",
+              "inverse-surface": "#d4e4fa",
+              tertiary: "#faf6f7",
+              outline: "#849495",
+              "surface-container-low": "#0d1c2d",
+              surface: "#051424",
+              primary: "#e1fdff",
+              "on-tertiary": "#313031",
+              "surface-container": "#122131",
+              secondary: "#d0bcff",
+              "on-secondary-fixed-variant": "#5516be",
+              "inverse-primary": "#00696f",
+              "surface-container-lowest": "#010f1f",
+              "secondary-fixed-dim": "#d0bcff",
+              "on-primary-container": "#006a71",
+              "on-error": "#690005",
+              "primary-fixed-dim": "#00dbe7",
+              "on-primary-fixed-variant": "#004f54",
+              "surface-dim": "#051424",
+              "on-background": "#d4e4fa",
+              "surface-variant": "#273647",
+              "tertiary-fixed-dim": "#c8c6c7",
+              background: "#051424",
+              "on-error-container": "#ffdad6",
+              "inverse-on-surface": "#233143",
+              error: "#ffb4ab",
+              "primary-fixed": "#74f5ff",
+              "on-tertiary-fixed": "#1c1b1c",
+              "on-surface-variant": "#b9cacb",
+              "on-primary": "#00363a",
+              "primary-container": "#00f2ff",
+              "surface-tint": "#00dbe7",
+              "on-primary-fixed": "#002022",
+              "surface-container-high": "#1c2b3c",
+              "on-tertiary-fixed-variant": "#474647",
+              "surface-bright": "#2c3a4c",
+              "surface-container-highest": "#273647",
+              "tertiary-container": "#dddadb",
+              "on-secondary": "#3c0091",
+              "secondary-fixed": "#e9ddff",
+              "on-secondary-container": "#c4abff",
+              "outline-variant": "#3a494b",
+              "on-tertiary-container": "#605f60",
+              "on-secondary-fixed": "#23005c",
+              "secondary-container": "#571bc1",
+              "tertiary-fixed": "#e5e2e3",
+              "error-container": "#93000a",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "container-max": "1280px",
+              "margin-lg": "80px",
+              gutter: "24px",
+              unit: "4px",
+              "margin-md": "40px",
+              "margin-sm": "16px",
+            },
+            fontFamily: {
+              "headline-md": ["Space Grotesk"],
+              "label-mono": ["JetBrains Mono"],
+              "body-lg": ["Inter"],
+              "headline-lg": ["Space Grotesk"],
+              "headline-lg-mobile": ["Space Grotesk"],
+              "display-lg": ["Space Grotesk"],
+              "body-md": ["Inter"],
+              "data-point": ["JetBrains Mono"],
+            },
+            fontSize: {
+              "headline-md": [
+                "32px",
+                {
+                  lineHeight: "1.3",
+                  fontWeight: "500",
+                },
+              ],
+              "label-mono": [
+                "14px",
+                {
+                  lineHeight: "1.4",
+                  letterSpacing: "0.05em",
+                  fontWeight: "500",
+                },
+              ],
+              "body-lg": [
+                "18px",
+                {
+                  lineHeight: "1.6",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-lg": [
+                "48px",
+                {
+                  lineHeight: "1.2",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-lg-mobile": [
+                "32px",
+                {
+                  lineHeight: "1.2",
+                  fontWeight: "600",
+                },
+              ],
+              "display-lg": [
+                "72px",
+                {
+                  lineHeight: "1.1",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-md": [
+                "16px",
+                {
+                  lineHeight: "1.5",
+                  fontWeight: "400",
+                },
+              ],
+              "data-point": [
+                "12px",
+                {
+                  lineHeight: "1.0",
+                  fontWeight: "700",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site-nav.js" defer></script>
+  </head>
+  <body
+    class="page-education bg-background text-on-background min-h-screen grid-bg relative selection:bg-primary-fixed-dim selection:text-background flex flex-col pt-32"
+  >
+    <!-- TopAppBar -->
+    <nav
+      class="site-nav bg-surface/40 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/20 shadow-[0_4px_20px_rgba(0,219,231,0.1)]"
+    >
+      <div
+        class="site-nav-inner flex justify-between items-center px-margin-lg h-20 max-w-container-max mx-auto md:px-margin-md max-md:px-margin-sm max-md:hidden"
+      >
+        <div class="flex items-center gap-3 nav-link cursor-pointer">
+          <div class="w-10 h-10 flex items-center justify-center">
+            <img
+              alt="KB_LOGO"
+              class="w-8 h-8 object-contain"
+              src="https://lh3.googleusercontent.com/aida/ADBb0uhq9zidnK6udoFEu-4d7hMEwDpYyfXvDPL43fJbzqF4H6kqjRdlqhk61elMpYAfd5lQthlWi9IbA7odkEibPtn12oya--N-UzluWe1ZbtsMkXqYYKfoBZqYqHm28JC9J4PKjd5q7WCKE55G-eNLlkL8GSxS55imqrcBCChoxiFdib6bfsesdDw9ttdPHpInsiKJm6ofeGiOReDxPi8ApOHmqgWFMyaBG6njtYP1DDOqmx53IAnRVWoyoOc"
+            />
+          </div>
+        </div>
+        <div class="site-nav-links hidden md:flex gap-8 items-center h-full">
+          <a
+            class="site-nav-link text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed-dim transition-colors h-full flex items-center hover:bg-primary-fixed-dim/10 transition-all duration-300 px-4"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            class="site-nav-link text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed-dim transition-colors h-full flex items-center hover:bg-primary-fixed-dim/10 transition-all duration-300 px-4"
+            href="experience_page.html"
+            >Experience</a
+          >
+          <a
+            class="site-nav-link text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed-dim transition-colors h-full flex items-center hover:bg-primary-fixed-dim/10 transition-all duration-300 px-4"
+            href="projects_page.html"
+            >Projects</a
+          >
+          <a
+            class="site-nav-link text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed-dim transition-colors h-full flex items-center hover:bg-primary-fixed-dim/10 transition-all duration-300 px-4"
+            href="certifications_page.html"
+            >Certifications</a
+          >
+          <a
+            class="site-nav-link text-primary-fixed-dim border-b-2 border-primary-fixed-dim pb-1 font-label-mono text-label-mono h-full flex items-center hover:bg-primary-fixed-dim/10 transition-all duration-300 px-4"
+            href="education_page.html"
+            >Education</a
+          >
+        <button
+            class="text-primary-fixed-dim hover:bg-primary-fixed-dim/10 p-2 rounded transition-all duration-300 ml-4"
+            id="terminal-btn"
+          >
+            <span class="material-symbols-outlined">terminal</span>
+          </button>
+        </div>
+        <button class="md:hidden text-primary-fixed-dim nav-link">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </nav>
+    <!-- Chatbot UI -->
+    <div
+      class="hidden fixed bottom-24 right-8 md:right-margin-lg w-80 bg-surface-container border border-outline-variant/30 rounded-lg shadow-2xl z-50 glass-panel"
+      id="chatbot-ui"
+    >
+      <div
+        class="p-4 border-b border-outline-variant/30 flex justify-between items-center bg-surface-container-high/50"
+      >
+        <span
+          class="font-label-mono text-primary-fixed-dim text-sm uppercase tracking-wider flex items-center gap-2"
+        >
+          <span class="material-symbols-outlined text-sm">terminal</span>
+          COMMUNICATION
+        </span>
+        <button
+          class="text-on-surface-variant hover:text-primary transition-colors"
+          id="close-chatbot"
+        >
+          <span class="material-symbols-outlined text-sm">close</span>
+        </button>
+      </div>
+      <div class="p-4 space-y-4">
+        <div class="flex gap-3">
+          <div
+            class="w-8 h-8 rounded-full bg-primary-fixed-dim/20 flex items-center justify-center text-primary-fixed-dim shrink-0"
+          >
+            <span class="material-symbols-outlined text-sm">smart_toy</span>
+          </div>
+          <div
+            class="bg-surface-container-low p-3 rounded-lg rounded-tl-none border border-outline-variant/20"
+          >
+            <p class="font-body-md text-sm text-on-surface">
+              How would you like to contact me?
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-col gap-2 pl-11">
+          <a
+            class="font-label-mono text-xs text-primary-fixed-dim hover:text-primary hover:bg-primary-fixed-dim/10 p-2 border border-primary-fixed-dim/30 rounded text-center transition-colors"
+            href="#"
+            >FACEBOOK</a
+          >
+          <a
+            class="font-label-mono text-xs text-primary-fixed-dim hover:text-primary hover:bg-primary-fixed-dim/10 p-2 border border-primary-fixed-dim/30 rounded text-center transition-colors"
+            href="#"
+            >INSTAGRAM</a
+          >
+          <a
+            class="font-label-mono text-xs text-primary-fixed-dim hover:text-primary hover:bg-primary-fixed-dim/10 p-2 border border-primary-fixed-dim/30 rounded text-center transition-colors"
+            href="#"
+            >LINKEDIN</a
+          >
+          <a
+            class="font-label-mono text-xs text-primary-fixed-dim hover:text-primary hover:bg-primary-fixed-dim/10 p-2 border border-primary-fixed-dim/30 rounded text-center transition-colors"
+            href="#"
+            >GMAIL</a
+          >
+        </div>
+      </div>
+    </div>
+    <!-- Main Content -->
+    <main
+      class="flex-grow pt-8 pb-24 px-margin-lg max-w-container-max mx-auto w-full md:px-margin-md max-md:px-margin-sm"
+    >
+      <header class="mb-16 md:mb-12 max-md:mb-8 animate-fade-in-up delay-100">
+        <h1
+          class="font-display-lg text-display-lg max-md:font-headline-lg-mobile max-md:text-headline-lg-mobile mb-4"
+        >
+          EDUCATION HISTORY
+        </h1>
+        <p
+          class="font-label-mono text-label-mono text-primary-fixed-dim uppercase tracking-wider opacity-80"
+        >
+          // ACADEMIC RECORD AND LEARNING PATHWAYS
+        </p>
+      </header>
+      <div class="flex flex-col gap-8 mb-16 animate-fade-in-up delay-200">
+        <!-- Education Card -->
+        <article
+          class="glass-panel rounded-lg p-8 md:p-6 flex flex-col justify-between group relative overflow-hidden"
+        >
+          <div
+            class="absolute top-0 right-0 w-32 h-32 rounded-bl-full pointer-events-none"
+          ></div>
+          <div
+            class="absolute -left-4 top-1/4 w-1 h-12 bg-primary-fixed-dim shadow-[0_0_8px_rgba(0,219,231,0.8)] rounded-r-full"
+          ></div>
+          <div class="absolute top-6 right-6">
+            <div class="status-dot w-2 h-2 rounded-full"></div>
+          </div>
+          <div class="relative z-10 w-full">
+            <div
+              class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-4 border-b border-outline-variant/30 pb-6"
+            >
+              <div>
+                <h2
+                  class="font-headline-md text-headline-md text-on-background mb-2 group-hover:text-primary-fixed-dim transition-colors"
+                >
+                  Bachelor of Science in Information Systems
+                </h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">
+                  Technological University of the Philippines - Manila
+                </p>
+              </div>
+              <div
+                class="flex flex-col items-end max-md:items-start gap-2"
+              ></div>
+            </div>
+            <div class="space-y-4 mb-6">
+              <h3
+                class="font-label-mono text-label-mono text-outline uppercase tracking-wider flex items-center gap-2"
+              >
+                <span class="material-symbols-outlined text-sm"
+                  >library_books</span
+                >
+                Key Coursework
+              </h3>
+              <div
+                class="bg-surface-dim border border-outline-variant/50 rounded-DEFAULT p-4"
+              >
+                <div class="flex flex-wrap gap-2">
+                  <span
+                    class="px-2 py-1 bg-secondary-container/15 text-secondary-fixed-dim font-label-mono text-data-point border border-secondary-container/30"
+                    >System Architecture</span
+                  >
+                  <span
+                    class="px-2 py-1 bg-secondary-container/15 text-secondary-fixed-dim font-label-mono text-data-point border border-secondary-container/30"
+                    >Database Management</span
+                  >
+                  <span
+                    class="px-2 py-1 bg-secondary-container/15 text-secondary-fixed-dim font-label-mono text-data-point border border-secondary-container/30"
+                    >System Analysis and Design</span
+                  >
+                  <span
+                    class="px-2 py-1 bg-secondary-container/15 text-secondary-fixed-dim font-label-mono text-data-point border border-secondary-container/30"
+                    >Project Management</span
+                  >
+                  <span
+                    class="px-2 py-1 bg-secondary-container/15 text-secondary-fixed-dim font-label-mono text-data-point border border-secondary-container/30"
+                    >Business &amp; IT Alignment</span
+                  >
+                  <span
+                    class="px-2 py-1 bg-secondary-container/15 text-secondary-fixed-dim font-label-mono text-data-point border border-secondary-container/30"
+                    >IT Audit</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-surface-container-lowest w-full py-margin-md border-t border-outline-variant/30 mt-auto animate-fade-in-up delay-200"
+    >
+      <div
+        class="flex flex-col md:flex-row justify-between items-center px-margin-lg max-w-container-max mx-auto gap-gutter md:px-margin-md max-md:px-margin-sm"
+      >
+        <div
+          class="font-label-mono text-data-point text-outline hover:text-on-surface transition-colors"
+        >
+          © 2026 KENNETH BALBON // LOC: 1126, QUEZON CITY, PHILIPPINES
+        </div>
+        <div class="flex gap-6">
+          <a
+            class="text-outline font-label-mono text-label-mono hover:text-on-surface transition-colors hover:text-primary-fixed-dim hover:underline decoration-primary-fixed-dim decoration-2"
+            href="https://github.com/nolifekenn"
+            >GITHUB</a
+          >
+          <a
+            class="text-outline font-label-mono text-label-mono hover:text-on-surface transition-colors hover:text-primary-fixed-dim hover:underline decoration-primary-fixed-dim decoration-2"
+            href="logs_page.html"
+            >LOGS</a
+          >
+        </div>
+      </div>
+    </footer>
+     <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const terminalBtn = document.getElementById('terminal-btn');
+        const chatbotUi = document.getElementById('chatbot-ui');
+        const closeBtn = document.getElementById('close-chatbot');
+
+        if (terminalBtn && chatbotUi && closeBtn) {
+          terminalBtn.addEventListener('click', () => {
+            chatbotUi.classList.toggle('hidden');
+          });
+
+          closeBtn.addEventListener('click', () => {
+            chatbotUi.classList.add('hidden');
+          });
+        }
+      });
+    </script>
+    </div>
+  </body>
+</html>
